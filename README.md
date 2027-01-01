@@ -5,7 +5,7 @@
 > commissioned or endorsed by it, and is not affiliated with it in any way. The Suez Canal
 > Authority name appears only as the real-world domain chosen to model.
 
-**Course:** Database Systems — course project
+**Course:** Database Systems Design - course project
 **Supervisor:** Dr. Ahmed Fathalla
 **Team:** Abeer Ahmed, Eman Ebrahiem, Mariam Abdalluh, Mariem Mohammed, [Rahma Essam](https://github.com/rahmaessam22), [Shrouq Ramadan](https://github.com/shrouq406)
 

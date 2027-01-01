@@ -7,7 +7,7 @@
 
 **Course:** Database Systems — course project
 **Supervisor:** Dr. Ahmed Fathalla
-**Team:** Abeer Ahmed, Eman Ebrahiem, Mariam Abdalluh, Mariem Mohammed, Rahma Essam, [Shrouq Ramadan](https://github.com/shrouq406)
+**Team:** Abeer Ahmed, Eman Ebrahiem, Mariam Abdalluh, Mariem Mohammed, [Rahma Essam](https://github.com/rahmaessam22), [Shrouq Ramadan](https://github.com/shrouq406)
 
 ---
 
